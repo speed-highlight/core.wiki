@@ -14,7 +14,7 @@ Change the background and default color,
 }
 ```
 
-Change tokens style,
+Change [token](https://github.com/matubu/speed_highlight_js/wiki/Token-list) style,
 ```css
 .shj-syn-[token-name] {color: ...}
 ```
