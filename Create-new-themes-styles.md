@@ -42,4 +42,4 @@ Change the default header thing
 ## Get creative
 
 Feel free to get creative and change other more fancy things,
-And if you need more answer the default css file can maybe help you
+and if you need more answer the default css file can maybe help you
