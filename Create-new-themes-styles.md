@@ -1,4 +1,4 @@
-# Basics
+# Basics :gear:
 
 In your css file you can import the default styling or start from the ground up,
 ```css
@@ -39,7 +39,7 @@ Change the default header thing
 [class*="shj-lang-"]:not(code):before {...}
 ```
 
-## Get creative
+## Get creative :art:
 
 Feel free to get creative and change other more fancy things,
 and if you need more answer the default css file can maybe help you
