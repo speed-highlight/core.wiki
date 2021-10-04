@@ -39,6 +39,20 @@ Change the default header thing
 [class*="shj-lang-"]:not(code):before {...}
 ```
 
+## Terminal :technologist:
+
+For terminal coloring you can use [escape color code](https://en.wikipedia.org/wiki/ANSI_escape_code):
+
+| black    | red      | green    | gray     | yellow   | blue     | magenta  | cyan     | white    |
+| -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- |
+| \x1b[30m | \x1b[31m | \x1b[32m | \x1b[90m | \x1b[33m | \x1b[34m | \x1b[35m | \x1b[36m | \x1b[37m |
+
+```js
+export default {
+  token_name: 'color code',
+};
+```
+
 ## Get creative :art:
 
 Feel free to get creative and change other more fancy things,
