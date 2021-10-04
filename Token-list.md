@@ -1,4 +1,4 @@
-# Tokens
+# Tokens :label:
 
 This is the list of token that you can use to create new languages and new themes
 
