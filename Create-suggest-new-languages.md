@@ -1,12 +1,10 @@
-# Suggest new languages
+# Suggest new languages :page_with_curl:
 
 Fell free to suggest new language by creating an new issue
 
-# Create and improve languages
+# Create and improve languages :memo:
 
-To create a new language rules:
-
-Create a file languages/**[language-name]**.js
+Create or go to the file at languages/**[language-name]**.js
 
 The default export of that file should be an `Array`
 
@@ -69,7 +67,7 @@ You can also change the default type/token of that entire language by exporting 
 export let type = 'oper';
 ```
 
-## Tips
+## Tips :bulb:
 
 ### Extend existing languages
 
