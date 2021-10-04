@@ -18,3 +18,4 @@ This is the list of token that you can use to create new languages and new theme
 | num        | Numbers                      |
 | oper       | Operators                    |
 | str        | String                       |
+| esc        | Escape charaters             |
