@@ -26,12 +26,17 @@ Change line numbering style,
 
 Change inline style,
 ```css
-code[class*="shj-lang-"] {...}
+shj-inline {...}
+```
+
+Change oneline style,
+```css
+.shj-oneline {...}
 ```
 
 Change multiline style,
 ```css
-[class*="shj-lang-"]:not(code) {...}
+.shj-multiline {...}
 ```
 
 Change the default header thing
