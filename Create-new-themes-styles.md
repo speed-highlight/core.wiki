@@ -41,7 +41,7 @@ Change multiline style,
 
 Change the default header thing
 ```css
-[class*="shj-lang-"]:not(code):before {...}
+.shj-multiline:before {...}
 ```
 
 ## Terminal :technologist:
