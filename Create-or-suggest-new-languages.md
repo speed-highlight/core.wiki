@@ -24,8 +24,8 @@ a `match` key regex with the global flag,
 and a `type` is [type/token](https://github.com/matubu/speed_highlight_js/wiki/Token-list)
 ```js
 {
-	match: /helloworld/g,
-	type: 'kwd'
+	type: 'kwd',
+	match: /helloworld/g
 }
 ```
 Therefore everything that match the regex `/helloworld/g,` will be consider as a token of type `kwd`/`keyword`
@@ -53,12 +53,12 @@ using a string with the language name
 You can also inline it
 ```js
 {
+	// will be used as the default color for the sub language (only work for inline sublanguage)
+	type: '[default type of that sub thing]',
 	match: /sub/g,
 	sub: [
 		// inline sublanguage rules
-	],
-	// will be used as the default color for the sub language (only work for inline sublanguage)
-	type: '[default type of that sub thing]'
+	]
 }
 ```
 
