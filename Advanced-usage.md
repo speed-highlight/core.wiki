@@ -15,5 +15,4 @@ highlightElement(elm, '[language]', '[multi|in|one]line')
 
 # Styling 🌈
 
-* The class `shj-mode-noheader` allow you to remove the header with the language name
-* The class `shj-mode-window` allow you to replace your code snippet by a apple like window
+* The class `shj-mode-header` will add a header with the language name
