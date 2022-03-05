@@ -10,8 +10,10 @@ document
 
 The `highlightElement` can also take the `language` and the `layout mode` of element to highlight:
 ```js
-highlightElement(elm, '[language]', '[multi|in|one]line')
+highlightElement(elm, '[language]', '[multi|in|one]line', { hideLineNumbers: true })
 ```
+and also an option object who contains
+* `hideLineNumbers` (by default `false`) that allow you to hide the line numbering
 
 # Styling 🌈
 
