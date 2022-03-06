@@ -69,7 +69,7 @@ export let type = 'oper';
 
 ## Tips 💡
 
-### Extend existing languages
+### Extend existing languages ♻️
 
 If you are creating a language similar to a language, you may want to use work that has already been done on that language
 
