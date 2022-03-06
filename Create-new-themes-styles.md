@@ -1,4 +1,4 @@
-# Basics :gear:
+# Basics ⚙️
 
 In your css file you can import the default styling or start from the ground up,
 ```css
@@ -44,7 +44,7 @@ Change the default header thing
 .shj-multiline:before {...}
 ```
 
-## Terminal :technologist:
+## Terminal 🧑‍💻
 
 For terminal coloring you can use [escape color code](https://en.wikipedia.org/wiki/ANSI_escape_code):
 
@@ -58,7 +58,7 @@ export default {
 };
 ```
 
-## Get creative :art:
+## Get creative 🎨
 
 Feel free to get creative and change other more fancy things,
 and if you need more answer the default css file can maybe help you
