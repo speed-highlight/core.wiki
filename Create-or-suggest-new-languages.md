@@ -1,8 +1,8 @@
-# Suggest new languages :page_with_curl:
+# Suggest new languages 📃
 
 Fell free to suggest new language by creating an new issue
 
-# Create and improve languages :memo:
+# Create and improve languages 📝
 
 Create or go to the file at languages/**[language-name]**.js
 
@@ -67,7 +67,7 @@ You can also change the default type/token of that entire language by exporting 
 export let type = 'oper';
 ```
 
-## Tips :bulb:
+## Tips 💡
 
 ### Extend existing languages
 
